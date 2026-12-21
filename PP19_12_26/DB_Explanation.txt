@@ -1,0 +1,10 @@
+Sir I revised keys in SQL and DDL,DML,BASICS,JOINS,Aggeregate functions in DBMS .
+I studied about the why B+ is used of B trees . Here are some points on my understanding 
+
+*B+ trees are at same level , so the I/O operations take almost similar time for different types of queries , so user doesn't feel different (fluctuation) in time while retrieval 
+*And then B+ trees store data in sorted order in the leaf nodes , so it acts as a kind of linked list and speed up the retrieval 
+*B+ trees doesn't undergo backtracking like B trees , so the unnecessary time wasted in backtracking is saved in B+ trees .
+
+These are some points i understood sir , but yes i want so get some more clarity . If possible please explain about this[for 3 or 5 mins briefly] in future call sir 
+
+I didn't revised Normalisation sir , i will revise it in free time for sure  , i instead spent time on that basics sir . 
