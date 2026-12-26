@@ -1,0 +1,21 @@
+I studied about ACID properties in GFG and using GPT
+I already learned about optimistic and pessimistic locking during my project , so i just revised about it 
+Transaction Isolation level is new to me :
+I learned about read commited and repeated read .
+
+Question :
+Paste a 5-bullet summary in the group explaining how you would stop two simultaneous requests from 
+spending the last ₹500 in the same wallet ?
+
+My answer :
+Actually there is a confusion in the question , like whether i want to stop and save the 500 rupees remaining in a account (or)
+I want to prevent two persons spending the same 500 .
+
+Now if i want to talk about concurrency , lets say what i will do if i want to same 500 , so that two transactions won't read the same 
+and leads to data inconsistency . I would go for pessimistic locking rather than optimistic locking .Because optimistic locking will work in a situation where frequent changes are rare .
+pessimistic locking is best for scenarios where frequent changes(updates) occur . So once user 1 enters the transaction , pessimistic locking 
+will lock the row so that no other transaction can read it or write it . Once the transaction by user 1 is completed then only user 2 will be allowed to read or write .
+This helps to maintain data consistency and provides Isolation .
+
+But there are some few drawbacks also , the user 2 wants to wait until user 1 completes his transaction(it may commited or rolled back) 
+but user 2 wants to wait.
